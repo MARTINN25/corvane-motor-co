@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corvane Motor Co. — A British Icon Reimagined</title>
+  <meta name="description" content="Corvane Motor Co. builds hand-made, ground-up reimagined classic 4x4s with modern V8 performance. Build yours with the Corvane configurator.">
+  <meta name="theme-color" content="#1b1516">
+  <meta property="og:title" content="Corvane Motor Co. — A British Icon Reimagined">
+  <meta property="og:image" content="assets/img/bonnet-red.webp">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/masks.css?v=1">
+  <link rel="stylesheet" href="css/style.css?v=21">
+</head>
+<body class="is-locked">
+
+  <!-- Loader -->
+  <div class="loader" aria-hidden="true">
+    <svg class="badge" viewBox="0 0 120 84"><path class="b-shape" d="M24 3h72a6 6 0 0 1 5.3 3.2l16 32.6a6 6 0 0 1 0 5.3l-16 32.7A6 6 0 0 1 96 81H24a6 6 0 0 1-5.3-3.2l-16-32.7a6 6 0 0 1 0-5.3l16-32.6A6 6 0 0 1 24 3z"/><path class="b-art" fill-rule="evenodd" d="M34 18h11l15 22 15-22h11L60 54zM55 12h10l-5 6z"/><text class="b-art" x="60" y="68" text-anchor="middle" font-family="EB Garamond, serif" font-weight="700" font-size="15.5" letter-spacing="1.4">CORVANE</text></svg>
+    <div class="loader__bar"><span></span></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="wrap header__in">
+      <a href="#top" class="logo" aria-label="Corvane Motor Co. — home">
+        <svg class="badge" viewBox="0 0 120 84" aria-hidden="true"><path class="b-shape" d="M24 3h72a6 6 0 0 1 5.3 3.2l16 32.6a6 6 0 0 1 0 5.3l-16 32.7A6 6 0 0 1 96 81H24a6 6 0 0 1-5.3-3.2l-16-32.7a6 6 0 0 1 0-5.3l16-32.6A6 6 0 0 1 24 3z"/><path class="b-art" fill-rule="evenodd" d="M34 18h11l15 22 15-22h11L60 54zM55 12h10l-5 6z"/><text class="b-art" x="60" y="68" text-anchor="middle" font-family="EB Garamond, serif" font-weight="700" font-size="15.5" letter-spacing="1.4">CORVANE</text></svg>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#who" data-spy="who">Who we are</a>
+        <a href="#legend" data-spy="legend">What is a Corvane?</a>
+        <a href="#store" data-spy="store">Store</a>
+        <a href="#gallery" data-spy="gallery">Media</a>
+      </nav>
+      <div class="header__right">
+        <a href="configurator.html" class="header__cfg">Configurator</a>
+        <button class="btn btn--outline btn--small" data-contact>Contact</button>
+        <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mmenu" id="mmenu" aria-hidden="true">
+    <div class="mmenu__top">
+      <h2 class="h-display">Ready to build<br>your Corvane?</h2>
+      <p>Create something truly special.</p>
+      <a href="configurator.html" class="btn btn--white">Configurator</a><br>
+      <button class="btn btn--white" data-contact>Contact</button>
+    </div>
+    <div class="mmenu__nav">
+      <ul>
+        <li><a href="#who">Who we are</a></li>
+        <li><a href="#legend">What is a Corvane?</a></li>
+        <li><a href="#store">Store</a></li>
+        <li><a href="#gallery">Media</a></li>
+      </ul>
+      <svg class="badge badge--outline" viewBox="0 0 120 84" aria-hidden="true"><path class="b-shape" d="M24 3h72a6 6 0 0 1 5.3 3.2l16 32.6a6 6 0 0 1 0 5.3l-16 32.7A6 6 0 0 1 96 81H24a6 6 0 0 1-5.3-3.2l-16-32.7a6 6 0 0 1 0-5.3l16-32.6A6 6 0 0 1 24 3z"/><path class="b-art" fill-rule="evenodd" d="M34 18h11l15 22 15-22h11L60 54zM55 12h10l-5 6z"/><text class="b-art" x="60" y="68" text-anchor="middle" font-family="EB Garamond, serif" font-weight="700" font-size="15.5" letter-spacing="1.4">CORVANE</text></svg>
+    </div>
+    <div class="newsletter">
+      <h4>Newsletter</h4>
+      <form novalidate data-newsletter>
+        <label class="sr-only" for="nl-m">Email</label>
+        <input id="nl-m" type="email" placeholder="Enter your email..." autocomplete="email" required>
+        <button class="btn" type="submit">Submit</button>
+        <p class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Intro">
+      <div class="hero__bg">
+        <img src="assets/img/bonnet-red.webp" alt="Red Corvane 4x4 photographed from above in deep shadow" fetchpriority="high" data-parallax="0.12">
+        <div class="hero__grain"></div>
+      </div>
+      <div class="wrap hero__content">
+        <h1 class="h-display hero__title">
+          <span class="line-mask"><span>A British</span></span>
+          <span class="line-mask"><span>Icon</span></span>
+          <span class="line-mask"><span><em>Reimagined</em></span></span>
+        </h1>
+        <div class="hero__rule"></div>
+        <div class="hero__actions">
+          <a href="configurator.html" class="btn btn--white">Build yours</a>
+          <a href="#legend" class="link-u">Learn more</a>
+        </div>
+      </div>
+      <span class="hero__side">Signature Series · The 110</span>
+      <a href="#legend" class="hero__scroll" aria-label="Scroll down"><i></i>Scroll</a>
+    </section>
+
+    <!-- WORDMARK BAND -->
+    <section class="band" data-reveal aria-label="Corvane Motor Co.">
+      <span class="band__tag band__tag--l">Est. 2016</span>
+      <span class="band__tag band__tag--r">Hand-built 4x4</span>
+      <div class="band__mark">
+        <span class="band__line band__line--l"></span>
+        <p class="wordmark">
+          <span class="wordmark__main" data-chars>Corvane</span>
+          <span class="wordmark__rule"></span>
+          <span class="wordmark__sub">Motor <small>Co</small></span>
+        </p>
+        <span class="band__line band__line--r"></span>
+      </div>
+    </section>
+
+    <!-- WHAT IS A CORVANE -->
+    <section class="section what" id="legend">
+      <div class="wrap">
+        <div class="what__intro rv">
+          <p class="eyebrow">Corvane Motor Co.</p>
+          <h2 class="h-display h-lg">What is a Corvane?</h2>
+          <p class="lead">A classic British 4x4 rebuilt from the chassis up: modern V8 power, easy ownership and a premium cabin, wrapped in the boxy silhouette people still turn their heads for.</p>
+        </div>
+
+        <figure class="quote-card rv">
+          <blockquote>
+            <p>“We wanted to start from a bare chassis and make every decision ourselves. The first Signature Series is exactly that: the truck we always wanted to drive, built without shortcuts.”</p>
+            <cite>Founder, Corvane Motor Co.</cite>
+          </blockquote>
+          <div class="rv-img"><img src="assets/img/workshop-body.webp" alt="Bare aluminium body of a Corvane on a workshop stand under studio light" decoding="async"></div>
+        </figure>
+
+        <div class="stats">
+          <div class="stat rv"><span class="stat__num" data-count="430">0</span><span class="stat__label">Horsepower, LS3 V8</span></div>
+          <div class="stat rv"><span class="stat__num"><span data-count="6.2" data-dec="1">0</span><small>L</small></span><span class="stat__label">Naturally aspirated V8</span></div>
+          <div class="stat rv"><span class="stat__num"><span data-count="2000" data-sep>0</span><small>+</small></span><span class="stat__label">Hours to hand-build one</span></div>
+          <div class="stat rv"><span class="stat__num" data-count="15">0</span><span class="stat__label">Signature colours</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO WE ARE -->
+    <section class="section who" id="who">
+      <div class="wrap">
+        <h2 class="h-display h-lg who__title rv">
+          <span class="line-mask"><span>We are not restoring.</span></span>
+          <span class="line-mask"><span>We are <em>reimagining</em> a British icon</span></span>
+        </h2>
+
+        <div class="who__grid">
+          <div class="rv-img"><img src="assets/img/desert-rock.webp" alt="Brown Corvane climbing a sandstone ridge in the desert" decoding="async" data-parallax="0.05"></div>
+          <div class="who__text rv">
+            <h3 class="h-display h-md">What we do</h3>
+            <p>Corvane Motor Co. is a small workshop that hand-builds off-road vehicles. We keep the classic British 4x4 shape and put modern engineering underneath, so every truck is bespoke, easy to service and ready for daily use.</p>
+            <p>Each build is made to order and takes months, not weeks. You choose the colour, the top, the wheels and the cabin; we do the rest.</p>
+            <a href="#craft" class="btn">Learn more</a>
+          </div>
+        </div>
+
+        <figure class="who__second">
+          <div class="rv-img"><img src="assets/img/desert-front.webp" alt="Corvane parked head-on in a misty desert valley" decoding="async"></div>
+          <figcaption class="who__caption"><span>Signature Series · Bronze Brown</span><span>Factory Butte, Utah</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- REFINE -->
+    <section class="refine" data-reveal aria-label="Refining, reinventing and reimagining">
+      <div class="refine__bg">
+        <img src="assets/img/studio-wide.webp" alt="Coniston Green Corvane 110 with tan interior and open roll cage, studio shot" decoding="async">
+      </div>
+      <div class="wrap refine__in">
+        <div class="circle rv">
+          <svg viewBox="0 0 400 400" data-rotate aria-hidden="true">
+            <defs><path id="circ" d="M50,200 a150,150 0 1,1 300,0 a150,150 0 1,1 -300,0"/></defs>
+            <text><textPath href="#circ" startOffset="71" textLength="800" lengthAdjust="spacing">Refining, Reinventing &amp; Reimagining.</textPath></text>
+            <g transform="translate(50 200) rotate(-90) translate(-19 -17)"><path class="circle__mark" fill-rule="evenodd" d="M0 6h8l11 16 11-16h8L19 34zM15 0h8l-4 4z"/></g>
+          </svg>
+          <span class="sr-only">Refining, Reinventing &amp; Reimagining.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CRAFT -->
+    <section class="section craft" id="craft">
+      <div class="wrap">
+        <div class="craft__head">
+          <h2 class="h-display h-lg rv">Built by hand.<br><em>Built to last.</em></h2>
+          <p class="rv">Every Corvane starts as a bare chassis and leaves our workshop as a one-of-one. Over two thousand hours of fabrication, paint, wiring and trim go into each vehicle.</p>
+        </div>
+
+        <div class="triptych">
+          <article class="tile rv" tabindex="0">
+            <img src="assets/img/workshop-body.webp" alt="Raw body shell in the workshop" decoding="async">
+            <div class="tile__cap"><span>01</span><h3>Ground-up build</h3><p>Every panel is stripped, corrected and rebuilt on a new galvanised chassis. Nothing is carried over by accident.</p></div>
+          </article>
+          <article class="tile rv" tabindex="0">
+            <img src="assets/img/mountain-road.webp" alt="Dark Corvane driving fast on a mountain road" decoding="async">
+            <div class="tile__cap"><span>02</span><h3>Modern performance</h3><p>A modern V8, six-speed automatic and tuned coilovers make it as comfortable on the highway as it is on the trail.</p></div>
+          </article>
+          <article class="tile rv" tabindex="0">
+            <img src="assets/img/interior-top.webp" alt="Top-down view of a tan leather interior with roll cage" decoding="async">
+            <div class="tile__cap"><span>03</span><h3>Bespoke interior</h3><p>Hand-stitched leather, marine-grade fabrics and a cabin laid out exactly the way you want it.</p></div>
+          </article>
+        </div>
+
+        <div class="perf">
+          <div class="rv-img"><img src="assets/img/engine.webp" alt="LS3 V8 engine mounted in a Corvane chassis" decoding="async"></div>
+          <div class="perf__body rv">
+            <p class="eyebrow" style="color:#9b9b9b">Under the bonnet</p>
+            <h2 class="h-display h-md">Heritage outside.<br>Performance within.</h2>
+            <p>The heart of every Corvane is a fuel-injected V8 paired with a modern drivetrain — reliable, serviceable anywhere and genuinely quick.</p>
+            <ul class="spec">
+              <li><span>Engine</span><span>6.2L LS3 V8</span></li>
+              <li><span>Power / Torque</span><span>430 hp · 425 lb-ft</span></li>
+              <li><span>Transmission</span><span>6-speed automatic</span></li>
+              <li><span>Suspension</span><span>Long-travel coilovers</span></li>
+              <li><span>Brakes</span><span>4-wheel vented discs</span></li>
+              <li><span>Wheels &amp; tyres</span><span>16" steel · 35" all-terrain</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUILD YOUR CORVANE -->
+    <section class="section build" id="build">
+      <div class="wrap build__in">
+        <div class="build__text">
+          <h2 class="h-display h-lg">Build your<br>Corvane</h2>
+          <p class="rv">Want something truly unique? Customize your very own with the Corvane Motor Co. configurator. Choose your colors, your top, your wheels and interior — and see your very own Corvane come to life.</p>
+          <div class="rv"><a href="configurator.html" class="btn" id="buildLink">Build yours</a></div>
+          <div class="swatches rv" role="radiogroup" aria-label="Preview colours">
+            <button class="swatch is-active" style="background:#f3f2ee" data-build='{"paint":"alpine","top":"white","wheels":"white","interior":"brown"}' role="radio" aria-checked="true" aria-label="Alpine White"></button>
+            <button class="swatch" style="background:#45605a" data-build='{"paint":"coniston","top":"white","wheels":"black","interior":"brown"}' role="radio" aria-checked="false" aria-label="Coniston Green"></button>
+            <button class="swatch" style="background:#8a3427" data-build='{"paint":"sedona","top":"black","wheels":"black","interior":"brown"}' role="radio" aria-checked="false" aria-label="Sedona Red"></button>
+            <button class="swatch" style="background:#3e69b8" data-build='{"paint":"oslo","top":"white","wheels":"white","interior":"brown"}' role="radio" aria-checked="false" aria-label="Oslo Blue"></button>
+            <button class="swatch" style="background:#232425" data-build='{"paint":"santorini","top":"matched","wheels":"black","interior":"black"}' role="radio" aria-checked="false" aria-label="Santorini Black"></button>
+          </div>
+          <p class="build__name rv" aria-live="polite"><span id="buildName">Alpine White</span></p>
+        </div>
+        <div class="build__stage rv">
+          <div class="car" id="buildCar" role="img" aria-label="Corvane 110 colour preview">
+            <div class="car__body">
+              <img src="assets/img/config/base.jpg" alt="" class="car__base" width="785" height="820" decoding="async">
+              <div class="car__tint car__tint--body" data-layer="body"></div>
+              <div class="car__tint car__tint--top" data-layer="top"></div>
+              <div class="car__tint car__tint--wheels" data-layer="wheels"></div>
+              <div class="car__tint car__tint--interior" data-layer="interior"></div>
+              <div class="car__shine"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery" id="gallery">
+      <div class="wrap">
+        <div class="gallery__head rv">
+          <p class="eyebrow">Corvane</p>
+          <h2 class="h-display h-lg">Image gallery</h2>
+        </div>
+        <div class="grid-g">
+          <button class="g-item g-a rv" data-full="assets/img/materials.webp" data-cap="Choosing materials"><img src="assets/img/materials.webp" alt="Leather and fabric samples laid out next to a seat cushion" decoding="async"></button>
+          <button class="g-item g-b rv" data-full="assets/img/desert-rock.webp" data-cap="Into the badlands"><img src="assets/img/desert-rock.webp" alt="Corvane climbing a desert ridge" decoding="async"></button>
+          <button class="g-item g-c rv" data-full="assets/img/desert-front.webp" data-cap="Factory Butte"><img src="assets/img/desert-front.webp" alt="Corvane in a misty desert" decoding="async"></button>
+          <button class="g-item g-d rv" data-full="assets/img/suspension.webp" data-cap="Long-travel suspension"><img src="assets/img/suspension.webp" alt="Close-up of coilover suspension and axle" decoding="async"></button>
+          <button class="g-item g-e rv" data-full="assets/img/dark-red.webp" data-cap="Sedona at night"><img src="assets/img/dark-red.webp" alt="Dark red Corvane with soft top in shadow" decoding="async"></button>
+          <button class="g-item g-f rv" data-full="assets/img/gauges.webp" data-cap="Switchgear &amp; gauges"><img src="assets/img/gauges.webp" alt="Gauges and toggle switches on the dashboard" decoding="async"></button>
+          <button class="g-item g-g rv" data-full="assets/img/teal-fender.webp" data-cap="Ensenada Blue"><img src="assets/img/teal-fender.webp" alt="Front wing and headlight of a teal Corvane" decoding="async"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORE -->
+    <section class="section store" id="store">
+      <div class="wrap store__in">
+        <div class="rv">
+          <p class="eyebrow">Corvane Motor Co.</p>
+          <h2 class="h-display h-lg">The Corvane store</h2>
+          <p class="lead" style="margin-bottom:30px">Prints, apparel and owner essentials, made in small runs with the same attention to detail as our trucks. The store opens to owners first.</p>
+          <button class="btn" data-contact data-topic="Store">Get early access</button>
+        </div>
+        <ul class="store__list rv">
+          <li><div><b>Signature Series prints</b><span>Archival giclée, five colourways</span></div><em>Soon</em></li>
+          <li><div><b>Workshop jacket</b><span>Waxed cotton, embroidered badge</span></div><em>Soon</em></li>
+          <li><div><b>Owner's leather kit</b><span>Key fob, logbook cover, roll-up tool wrap</span></div><em>Soon</em></li>
+          <li><div><b>Trail recovery set</b><span>Soft shackles, strap, gloves, canvas bag</span></div><em>Soon</em></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="contact">
+      <div class="cta__bg" data-parallax="0.15"></div>
+      <svg class="badge badge--outline" viewBox="0 0 120 84" aria-hidden="true"><path class="b-shape" d="M24 3h72a6 6 0 0 1 5.3 3.2l16 32.6a6 6 0 0 1 0 5.3l-16 32.7A6 6 0 0 1 96 81H24a6 6 0 0 1-5.3-3.2l-16-32.7a6 6 0 0 1 0-5.3l16-32.6A6 6 0 0 1 24 3z"/><path class="b-art" fill-rule="evenodd" d="M34 18h11l15 22 15-22h11L60 54zM55 12h10l-5 6z"/><text class="b-art" x="60" y="68" text-anchor="middle" font-family="EB Garamond, serif" font-weight="700" font-size="15.5" letter-spacing="1.4">CORVANE</text></svg>
+      <div class="wrap cta__in">
+        <div class="rv">
+          <h2 class="h-display h-xl">Ready to build<br>your Corvane?</h2>
+          <p>Create something truly special.</p>
+        </div>
+        <div class="cta__btns rv">
+          <a href="configurator.html" class="btn btn--white">Configurator</a>
+          <button class="btn btn--white" data-contact>Contact</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <nav class="footer__nav" aria-label="Footer">
+          <a href="#who">Who we are</a>
+          <a href="#legend">What is a Corvane?</a>
+          <a href="#store">Store</a>
+          <a href="#gallery">Media</a>
+          <a href="configurator.html">Configurator</a>
+        </nav>
+        <svg class="badge badge--outline" viewBox="0 0 120 84" aria-hidden="true"><path class="b-shape" d="M24 3h72a6 6 0 0 1 5.3 3.2l16 32.6a6 6 0 0 1 0 5.3l-16 32.7A6 6 0 0 1 96 81H24a6 6 0 0 1-5.3-3.2l-16-32.7a6 6 0 0 1 0-5.3l16-32.6A6 6 0 0 1 24 3z"/><path class="b-art" fill-rule="evenodd" d="M34 18h11l15 22 15-22h11L60 54zM55 12h10l-5 6z"/><text class="b-art" x="60" y="68" text-anchor="middle" font-family="EB Garamond, serif" font-weight="700" font-size="15.5" letter-spacing="1.4">CORVANE</text></svg>
+        <div class="newsletter">
+          <h4>Newsletter</h4>
+          <form novalidate data-newsletter>
+            <label class="sr-only" for="nl-f">Email</label>
+            <input id="nl-f" type="email" placeholder="Enter your email..." autocomplete="email" required>
+            <button class="btn" type="submit">Submit</button>
+            <p class="form-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year></span> Corvane Motor Co. · Concept website for a fictional brand.</span>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-9.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Contact modal -->
+  <div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle" aria-hidden="true">
+    <div class="modal__overlay" data-close></div>
+    <div class="modal__box">
+      <button class="modal__close" data-close aria-label="Close">×</button>
+      <div class="modal__form">
+        <h2 class="h-display" id="contactTitle">Contact us</h2>
+        <p class="modal__sub">Tell us about the Corvane you have in mind. A build specialist will reply within one business day.</p>
+        <div class="build-summary" id="buildSummary"><b>Your build</b><span></span></div>
+        <form novalidate id="contactForm">
+          <div class="form-grid">
+            <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" autocomplete="name" required><span class="field__err">Please enter your name</span></div>
+            <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required><span class="field__err">Enter a valid email address</span></div>
+            <div class="field"><label for="c-phone">Phone <span style="font-weight:400;text-transform:none">(optional)</span></label><input id="c-phone" name="phone" type="tel" autocomplete="tel"><span class="field__err">Enter a valid phone number</span></div>
+            <div class="field"><label for="c-topic">I'm interested in</label>
+              <select id="c-topic" name="topic">
+                <option>Signature Series build</option>
+                <option>Custom commission</option>
+                <option>Test drive</option>
+                <option>Store</option>
+                <option>Press &amp; media</option>
+              </select>
+            </div>
+            <div class="field field--full"><label for="c-msg">Message</label><textarea id="c-msg" name="message" required></textarea><span class="field__err">Tell us a little about your project</span></div>
+          </div>
+          <button class="btn btn--block" type="submit">Send inquiry</button>
+        </form>
+      </div>
+      <div class="success" role="status" aria-live="polite">
+        <div class="success__icon"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h2 class="h-display">Thank you</h2>
+        <p class="modal__sub" data-success-text>Your inquiry is in. We'll be in touch within one business day.</p>
+        <button class="btn" data-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+    <button class="lightbox__close" aria-label="Close">×</button>
+    <button class="lightbox__prev" aria-label="Previous image">←</button>
+    <figure><img src="" alt=""><figcaption></figcaption></figure>
+    <button class="lightbox__next" aria-label="Next image">→</button>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/car-stage.js?v=1"></script>
+  <script src="js/main.js?v=20"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Configurator — Build your Corvane | Corvane Motor Co.</title>
+  <meta name="description" content="Build your own Corvane 110: choose from 15 signature colours, hard or soft tops, wheels and interior, then send your build to our team.">
+  <meta name="theme-color" content="#a3a3a3">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/masks.css?v=1">
+  <link rel="stylesheet" href="css/style.css?v=21">
+  <link rel="preload" as="image" href="assets/img/config/base.jpg">
+</head>
+<body class="cfg-page is-ready">
+
+  <!-- Header -->
+  <header class="header">
+    <div class="wrap header__in">
+      <a href="index.html" class="logo" aria-label="Corvane Motor Co. — home">
+        <svg class="badge" viewBox="0 0 120 84" aria-hidden="true"><path class="b-shape" d="M24 3h72a6 6 0 0 1 5.3 3.2l16 32.6a6 6 0 0 1 0 5.3l-16 32.7A6 6 0 0 1 96 81H24a6 6 0 0 1-5.3-3.2l-16-32.7a6 6 0 0 1 0-5.3l16-32.6A6 6 0 0 1 24 3z"/><path class="b-art" fill-rule="evenodd" d="M34 18h11l15 22 15-22h11L60 54zM55 12h10l-5 6z"/><text class="b-art" x="60" y="68" text-anchor="middle" font-family="EB Garamond, serif" font-weight="700" font-size="15.5" letter-spacing="1.4">CORVANE</text></svg>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html#who">Who we are</a>
+        <a href="index.html#legend">What is a Corvane?</a>
+        <a href="index.html#store">Store</a>
+        <a href="index.html#gallery">Media</a>
+      </nav>
+      <div class="header__right">
+        <a href="configurator.html" class="header__cfg is-active" aria-current="page">Configurator</a>
+        <button class="btn btn--outline btn--small" data-contact>Contact</button>
+        <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mmenu" id="mmenu" aria-hidden="true">
+    <div class="mmenu__top">
+      <h2 class="h-display">Ready to build<br>your Corvane?</h2>
+      <p>Create something truly special.</p>
+      <a href="#build" class="btn btn--white">Configurator</a><br>
+      <button class="btn btn--white" data-contact>Contact</button>
+    </div>
+    <div class="mmenu__nav">
+      <ul>
+        <li><a href="index.html#who">Who we are</a></li>
+        <li><a href="index.html#legend">What is a Corvane?</a></li>
+        <li><a href="index.html#store">Store</a></li>
+        <li><a href="index.html#gallery">Media</a></li>
+      </ul>
+      <svg class="badge badge--outline" viewBox="0 0 120 84" aria-hidden="true"><path class="b-shape" d="M24 3h72a6 6 0 0 1 5.3 3.2l16 32.6a6 6 0 0 1 0 5.3l-16 32.7A6 6 0 0 1 96 81H24a6 6 0 0 1-5.3-3.2l-16-32.7a6 6 0 0 1 0-5.3l16-32.6A6 6 0 0 1 24 3z"/><path class="b-art" fill-rule="evenodd" d="M34 18h11l15 22 15-22h11L60 54zM55 12h10l-5 6z"/><text class="b-art" x="60" y="68" text-anchor="middle" font-family="EB Garamond, serif" font-weight="700" font-size="15.5" letter-spacing="1.4">CORVANE</text></svg>
+    </div>
+    <div class="newsletter">
+      <h4>Newsletter</h4>
+      <form novalidate data-newsletter>
+        <label class="sr-only" for="nl-m">Email</label>
+        <input id="nl-m" type="email" placeholder="Enter your email..." autocomplete="email" required>
+        <button class="btn" type="submit">Submit</button>
+        <p class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <main class="cfg" id="build">
+    <div class="wrap cfg__in">
+
+      <!-- Options panel -->
+      <form class="panel" id="cfgForm" aria-label="Build your Corvane">
+        <h1 class="panel__title">Build your <b>Corvane</b></h1>
+
+        <fieldset class="opt-group">
+          <legend class="sr-only">Paint colour</legend>
+          <div class="paints" id="paints" role="radiogroup" aria-label="Paint colour"></div>
+        </fieldset>
+        <p class="panel__note">All options fully customizable<br>*colors shown for illustrative purposes</p>
+
+        <div class="opts">
+          <fieldset class="opt-group">
+            <legend>Top</legend>
+            <div class="opt-grid">
+              <label class="opt"><input type="radio" name="top" value="matched"><span class="opt__dot"></span>Hard Top Matched</label>
+              <label class="opt"><input type="radio" name="top" value="white" checked><span class="opt__dot"></span>Hard Top White</label>
+              <label class="opt"><input type="radio" name="top" value="brown"><span class="opt__dot"></span>Brown Top</label>
+              <label class="opt"><input type="radio" name="top" value="black"><span class="opt__dot"></span>Black Top</label>
+            </div>
+          </fieldset>
+
+          <div class="opts__row">
+            <fieldset class="opt-group">
+              <legend>Wheels</legend>
+              <div class="opt-grid opt-grid--1">
+                <label class="opt"><input type="radio" name="wheels" value="white" checked><span class="opt__dot"></span>White Wheels</label>
+                <label class="opt"><input type="radio" name="wheels" value="black"><span class="opt__dot"></span>Black Wheels</label>
+              </div>
+            </fieldset>
+            <fieldset class="opt-group">
+              <legend>Interior</legend>
+              <div class="opt-grid opt-grid--1">
+                <label class="opt"><input type="radio" name="interior" value="brown" checked><span class="opt__dot"></span>Brown Interior</label>
+                <label class="opt"><input type="radio" name="interior" value="black"><span class="opt__dot"></span>Black Interior</label>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+
+        <p class="panel__bar">A British icon <b>reimagined</b></p>
+
+        <div class="panel__tools">
+          <button type="button" id="shareBuild"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>Copy build link</button>
+          <button type="button" id="randomBuild"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>Surprise me</button>
+          <button type="button" id="resetBuild"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Reset</button>
+        </div>
+      </form>
+
+      <!-- Vehicle stage -->
+      <section class="stage" aria-live="polite">
+        <div class="car" id="car">
+          <div class="car__body">
+            <img src="assets/img/config/base.jpg" alt="" class="car__base" width="785" height="820">
+            <div class="car__tint car__tint--body" data-layer="body"></div>
+            <div class="car__tint car__tint--top" data-layer="top"></div>
+            <div class="car__tint car__tint--wheels" data-layer="wheels"></div>
+            <div class="car__tint car__tint--interior" data-layer="interior"></div>
+            <div class="car__shine"></div>
+          </div>
+        </div>
+        <p class="stage__name"><span id="paintName">Oslo Blue</span></p>
+        <p class="stage__meta"><span id="buildMeta">Hard Top White · White Wheels · Brown Interior</span> · <span class="stage__price">From <span id="price">$189,500</span></span></p>
+        <button class="btn" id="inquire">Inquire now</button>
+              </section>
+    </div>
+  </main>
+
+  <footer class="footer" style="padding:26px 0">
+    <div class="wrap footer__bottom" style="margin:0;padding:0;border:0">
+      <span>© <span data-year></span> Corvane Motor Co. · Concept website for a fictional brand.</span>
+      <a href="index.html" class="link-u">Back to home</a>
+    </div>
+  </footer>
+
+  <!-- Contact modal -->
+  <div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle" aria-hidden="true">
+    <div class="modal__overlay" data-close></div>
+    <div class="modal__box">
+      <button class="modal__close" data-close aria-label="Close">×</button>
+      <div class="modal__form">
+        <h2 class="h-display" id="contactTitle">Inquire now</h2>
+        <p class="modal__sub">Send us your build and a specialist will come back with pricing, timing and next steps within one business day.</p>
+        <div class="build-summary" id="buildSummary"><b>Your build</b><span></span></div>
+        <form novalidate id="contactForm">
+          <div class="form-grid">
+            <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" autocomplete="name" required><span class="field__err">Please enter your name</span></div>
+            <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required><span class="field__err">Enter a valid email address</span></div>
+            <div class="field"><label for="c-phone">Phone <span style="font-weight:400;text-transform:none">(optional)</span></label><input id="c-phone" name="phone" type="tel" autocomplete="tel"><span class="field__err">Enter a valid phone number</span></div>
+            <div class="field"><label for="c-topic">I'm interested in</label>
+              <select id="c-topic" name="topic">
+                <option>Signature Series build</option>
+                <option>Custom commission</option>
+                <option>Test drive</option>
+                <option>Store</option>
+                <option>Press &amp; media</option>
+              </select>
+            </div>
+            <div class="field field--full"><label for="c-msg">Message</label><textarea id="c-msg" name="message" required></textarea><span class="field__err">Tell us a little about your project</span></div>
+          </div>
+          <button class="btn btn--block" type="submit">Send inquiry</button>
+        </form>
+      </div>
+      <div class="success" role="status" aria-live="polite">
+        <div class="success__icon"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h2 class="h-display">Thank you</h2>
+        <p class="modal__sub" data-success-text>Your inquiry is in. We'll be in touch within one business day.</p>
+        <button class="btn" data-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js?v=20"></script>
+  <script src="js/car-stage.js?v=1"></script>
+  <script src="js/configurator.js?v=20"></script>
+</body>
+</html>
